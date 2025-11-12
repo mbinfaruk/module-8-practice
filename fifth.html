@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fourth </title>
+    <style>
+        .container{
+            /* display: grid;
+            grid-template-columns: repeat(2); */
+        }
+        .box{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 10px;
+            border: 1px solid rebeccapurple;
+            padding: 5px;
+            border-radius: 10px;
+            margin: 5px;
+        }
+        .boxd{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .boxd h3{
+            text-align: center;
+            font-size: 30px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .boxd button{
+            width: 20%;
+            padding: 2px;
+        }
+        .box img{
+            width: 100%;
+            border-radius: 10%;
+        }
+        @media screen and (max-width:576px) {
+            .container{
+                /* grid-template-columns: repeat(1,1fr); */
+                /* grid-template-rows: repeat(4,200px); */
+            }
+            .box{
+                grid-template-columns: repeat(1, 1fr);
+            }
+            .box-es{
+                display: flex;
+                flex-direction: column-reverse;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a><br><a href="first.html">First</a><br><a href="second.html">Second</a><br><a href="third-image.html">Third </a><br><a href="fourth.html">Fourth</a><br>
+    </nav>
+    <div class="container">
+        <div class="box">
+            <img src="images/me-huya.jpg" alt="">
+            <div class="boxd">
+                <h3>amar1</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore quidem deserunt ratione molestiae quas consequuntur quibusdam maiores odit reiciendis. Laudantium animi numquam sapiente temporibus sequi minus rerum neque velit at.</p>
+                <button>Click Here</button>
+            </div>
+        </div>
+        <div class="box box-es">
+            <div class="boxd">
+                <h3>amar2</h3>
+                <p>Amet quam dolore quaerat molestias voluptatibus veniam libero corrupti, vero rerum neque odio harum possimus facere! Voluptatibus hic exercitationem, amet expedita nihil ratione iure tempore, laborum facere unde maiores eos?</p>
+                <button>Sign Up</button>
+            </div>
+            <img src="images/iftar-party.jpg" alt="">
+        </div>
+    </div>
+</body>
+</html>
